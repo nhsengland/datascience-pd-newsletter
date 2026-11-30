@@ -80,12 +80,27 @@ ___
 # Datacise Open Learning Courses
 </div>
 
-[Datacise Open Learning](https://dataciseopenlearning.org/){target="_blank"} provide training for data science in research. Most courses concluded in November, but they also have a self-paced course. For more information, including how to register, follow the course link.
+[Datacise Open Learning](https://dataciseopenlearning.org/){target="_blank"} provide training for data science in research. There are a variety of courses coming up! For more information, including how to register, follow the course link.
+
+### [Themed Dataset Workgroup: Wales Environmental Datasets](https://dataciseopenlearning.org/courses/wales-environmental-datasets/){target="_blank"}
+**3rd December 2026, 10:00 - 11:30, Live Online**
+
+This course will introduce research in the SAIL databank on the wider determinants of health using linked longitudinal environmental data. We will cover how to measure environmental exposures using greenspace as an example, how this is linked using the residential anonymised linking field (RALF), and the scoping process for applying to use the data.
 
 ### [ADR UK Determining Healthy Households](https://dataciseopenlearning.org/courses/adr-uk-determining-healthy-households/){target="_blank"}
 **Self-paced, Online**
 
 A self-paced course on how to create Household Units of Analysis (HUAs) from line-level pseudonymised GP patient data.
+
+### [Trusted Research Environment (TRE) Courses](https://dataciseopenlearning.org/sail-databank/){target="_blank"}
+**Self-paced, Online**
+
+Explore our suite of Trusted Research Environment / Secure Data Environment (TRE/SDE) training specifically focussed on accessing and user inductions for SAIL Databank and Dementias Platform UK Data Portal and associated hubs. All courses are free, online and self-paced.
+
+### [Protecting Patient Privacy in AI for Responsible Sharing & Deployment](https://dataciseopenlearning.org/courses/protecting-patient-privacy-in-ai-for-responsible-sharing-deployment/){target="_blank"}
+**Self-paced, Online**
+
+This course introduces the privacy risks and vulnerabilities which exist in training AI models on sensitive healthcare datasets, and releasing them from trusted research environments. You will learn about these different privacy-preserving techniques and how they can be implemented given the type of data and models being used, as well as how it is being deployed or shared. You will also learn how to effectively evaluate your models to ensure they are private and safe.
 
 ___
 
