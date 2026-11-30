@@ -119,13 +119,6 @@ ___
 </div>
 Lots of exciting things coming up! See the [full calendar here](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}, and a small selection below.
 
-
-
-### [EVENT TITLE](event link){target="_blank"}
-**DATE, TIME, LOCATION,**
-
-A SHORT DESCRIPTION OF EVENT 
-
 ### [Optimisation and supervised learning for decision making: competitors or partners?](https://www.datascienceconnects.com/DataScience/Events/Event_display.aspx?EventKey=JORSDEC26&WebsiteKey=895c5ac3-48c4-4044-9150-a42812a702d2){target="_blank"}
 **Thursday 3rd December, 13:00 - 14:00, Online**
 
