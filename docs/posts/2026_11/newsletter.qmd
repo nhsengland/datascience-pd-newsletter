@@ -104,6 +104,15 @@ This course introduces the privacy risks and vulnerabilities which exist in trai
 
 ___
 
+<div class="section-heading">
+# HDR UK Learning Courses
+</div>
+
+Powered by HDR UK, there are a variety of courses [found here](https://hdruklearn.org/courses){target="_blank"} covering a variety of digital, data and health related topics. It's free to register and they are self-paced courses.
+
+Short videos, expert-led courses and live events - free to start, flexible to fit. Build the skills that healthcare and research need from you next.
+
+___
 
 <div class="section-heading">
 # Events
