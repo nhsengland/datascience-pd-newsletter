@@ -126,26 +126,32 @@ Lots of exciting things coming up! See the [full calendar here](https://future.n
 
 A SHORT DESCRIPTION OF EVENT 
 
+### [Optimisation and supervised learning for decision making: competitors or partners?](https://www.datascienceconnects.com/DataScience/Events/Event_display.aspx?EventKey=JORSDEC26&WebsiteKey=895c5ac3-48c4-4044-9150-a42812a702d2){target="_blank"}
+**Thursday 3rd December, 13:00 - 14:00, Online**
+
+Machine learning (ML) is a constantly growing research area. While optimisation researchers are trying to understand how to take advantage of ML methods, ML researchers are developing algorithms to solve classical optimisation problems.
+
+Given the huge impact of ML in a large variety of disciplines and application domains, an underlying discussion topic concerns the possibility that ML may become capable of replacing optimisation. As ML is a very broad research area, we focus on supervised learning, one of the most prominent approaches. 
+
+In this paper we discuss the different roles of optimisation and supervised learning in decision making processes, provide a high level overview of the ways in which each can enrich and benefit the other, and highlight research directions for an impactful interaction of the two paradigms.
+
+
+### [AI and democracy](https://www.lse.ac.uk/events/ai-democracy){target="_blank"}
+**Tuesday 19th January, 18:30 - 20:00, Online and In-Person (LSE Campus)**
+
+We cannot deny that AI is changing how our world operates. So what does this mean for democracy?
+
+In her inaugural lecture Helen Margetts examines how AI is changing the flow of information, collective action, citizen engagement, and why its democratic impact cannot be understood in isolation from other digital platforms. 
+
+She will consider the challenges and opportunities this new technological era presents for democratic governance. Following the talk from Helen Margetts, attendees will have the opportunity to ask questions. The event will conclude with a drinks reception.
+
+Registration with open on Monday 14th December.
+
 ___
 
 See more future events on the [calendar](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}
 
 Know of any events we should feature next month? Let us know by clicking the "Contribute" button, or [here](https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&labels=&projects=&template=suggest-some-newsletter-content-.md&title=){target="_blank"}.
-
-<div class="section-heading">
-# Knowledge Sharing
-</div>
-
-TEXT
-
-___
-
-
-<div class="section-heading">
-# Training Opportunities
-</div>
-
-TEXT
 
 ___
 
