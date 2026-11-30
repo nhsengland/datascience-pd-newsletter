@@ -26,6 +26,69 @@ If you cannot access something of interest to you, please [reach out](https://gi
 
 Thanks for reading! – newsletter team 
 
+<div class="section-heading">
+# November Analyst X Data Science Huddle
+</div>
+Recently, we had our November Analyst X Data Science Huddle!
+
+We heard from two projects:
+
+* Using classification and regression trees (CART) to investigate unknown ethnicity records in NHS emergency care data
+* Can Routine Pathway Data Identify ED Attendance Risk While Patients Wait?
+
+As always, thank you to our presenters for sharing their interesting work!
+
+Missed the session? [Check out the recording and PowerPoint slides here](https://future.nhs.uk/DataAnalytics/view?objectID=56936784){target="_blank"}, where you will also find the recordings of previous huddles.
+
+___
+
+<div class="section-heading">
+# December Analyst X Data Science Huddle
+</div>
+**Tuesday 8th December 2026, 13:30 - 14:30, Online**
+
+The Data Science Community for Health and Care have organised the next Analyst X Data Science Huddle for December. We will hear from two projects:
+
+* **From Activity Counts to GP Access Profiles: What 6,067 Practices Reveal Presented by Peter Seyi Oluwatimilehin**
+
+Time: 13:30 – 14:00
+
+Online consultation submissions, GP appointments and telephone calls are often analysed separately, offering only partial views of recorded activity. What becomes visible when we bring them into a common analytical framework?
+
+Using public NHS online-consultation and appointment data from April 2025 to March 2026, this talk traces the development of three recurring activity profiles across 6,067 English GP practices, from reproducible integration and unsupervised clustering to robustness testing and interpretation.
+
+Two findings challenge simple assumptions: the profile with longer booking intervals also had the highest median scores across five GP Patient Survey measures, although differences were modest; and, within a smaller telephone-data cohort, different representations of the same call outcomes produced markedly different profile assignments.
+
+The session explores how data coverage, feature design and uncertainty affect our conclusions, and how these profiles could support more focused local investigation without treating recorded activity as a measure of access quality.
+
+* **Time-Series Forecasting to Support Capacity Planning over the Holiday Presented by Vitor Barroso**
+
+Time: 14:00 – 14:30
+
+Each winter, our hospitals face increased pressure on bed stock and staff, typically related to higher demand from flu and cold cases. 
+
+Although occupancy and attendances often ease over the Christmas and New Year holiday period, January brings a sharp rebound as large cohorts of patients arrive within a short period. This sudden increase disrupts patient flow and adds operational pressure that can persist through the remaining winter months. 
+
+This project uses time-series forecasting to anticipate key measures such as bed occupancy, attendances, admissions, and discharges across the holiday period and into January. 
+
+By providing operational stakeholders with an early, evidence-based view of expected demand and patient flow, the forecasts are intended to support proactive capacity planning, resource allocation, and escalation decisions, helping services to prepare for the post-holiday surge and manage winter pressures more effectively. 
+
+___
+
+
+<div class="section-heading">
+# Datacise Open Learning Courses
+</div>
+
+[Datacise Open Learning](https://dataciseopenlearning.org/){target="_blank"} provide training for data science in research. Most courses concluded in November, but they also have a self-paced course. For more information, including how to register, follow the course link.
+
+### [ADR UK Determining Healthy Households](https://dataciseopenlearning.org/courses/adr-uk-determining-healthy-households/){target="_blank"}
+**Self-paced, Online**
+
+A self-paced course on how to create Household Units of Analysis (HUAs) from line-level pseudonymised GP patient data.
+
+___
+
 
 <div class="section-heading">
 # Events
