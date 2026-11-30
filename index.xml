@@ -10,8 +10,126 @@
 <atom:link href="https://nhsengland.github.io/datascience-pd-newsletter/index.xml" rel="self" type="application/rss+xml"/>
 <description>A newsletter to share professional development tips and opportunities for people interested in healthcare data science
 </description>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Thu, 29 Oct 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Data Science Community for Health and Care Newsletter November 2026</title>
+  <dc:creator>Elizabeth Kelly</dc:creator>
+  <link>https://nhsengland.github.io/datascience-pd-newsletter/posts/2026_11/newsletter.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://nhsengland.github.io/datascience-pd-newsletter/images/banner_nov.png" class="img-fluid"></p>
+<p>Welcome to the latest newsletter from the Data Science Community for Health and Care, brought to you by the NHS England Data Science Professional Development Functional Team.</p>
+<p>The newsletter team are always happy to receive constructive feedback, and we invite you to send us any contributions you may have.</p>
+<p>If you cannot access something of interest to you, please <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new" target="_blank">reach out</a>.</p>
+<p>Thanks for reading! – newsletter team</p>
+<section id="november-analyst-x-data-science-huddle" class="level1 section-heading">
+<h1>November Analyst X Data Science Huddle</h1>
+</section>
+<p>Recently, we had our November Analyst X Data Science Huddle!</p>
+<p>We heard from two projects:</p>
+<ul>
+<li>Using classification and regression trees (CART) to investigate unknown ethnicity records in NHS emergency care data</li>
+<li>Can Routine Pathway Data Identify ED Attendance Risk While Patients Wait?</li>
+</ul>
+<p>As always, thank you to our presenters for sharing their interesting work!</p>
+<p>Missed the session? <a href="https://future.nhs.uk/DataAnalytics/view?objectID=56936784" target="_blank">Check out the recording and PowerPoint slides here</a>, where you will also find the recordings of previous huddles.</p>
+<hr>
+<section id="december-analyst-x-data-science-huddle" class="level1 section-heading">
+<h1>December Analyst X Data Science Huddle</h1>
+</section>
+<p><strong>Tuesday 8th December 2026, 13:30 - 14:30, Online</strong></p>
+<p>The Data Science Community for Health and Care have organised the next Analyst X Data Science Huddle for December. We will hear from two projects:</p>
+<ul>
+<li><strong>From Activity Counts to GP Access Profiles: What 6,067 Practices Reveal Presented by Peter Seyi Oluwatimilehin</strong></li>
+</ul>
+<p>Time: 13:30 – 14:00</p>
+<p>Online consultation submissions, GP appointments and telephone calls are often analysed separately, offering only partial views of recorded activity. What becomes visible when we bring them into a common analytical framework?</p>
+<p>Using public NHS online-consultation and appointment data from April 2025 to March 2026, this talk traces the development of three recurring activity profiles across 6,067 English GP practices, from reproducible integration and unsupervised clustering to robustness testing and interpretation.</p>
+<p>Two findings challenge simple assumptions: the profile with longer booking intervals also had the highest median scores across five GP Patient Survey measures, although differences were modest; and, within a smaller telephone-data cohort, different representations of the same call outcomes produced markedly different profile assignments.</p>
+<p>The session explores how data coverage, feature design and uncertainty affect our conclusions, and how these profiles could support more focused local investigation without treating recorded activity as a measure of access quality.</p>
+<ul>
+<li><strong>Time-Series Forecasting to Support Capacity Planning over the Holiday Presented by Vitor Barroso</strong></li>
+</ul>
+<p>Time: 14:00 – 14:30</p>
+<p>Each winter, our hospitals face increased pressure on bed stock and staff, typically related to higher demand from flu and cold cases.</p>
+<p>Although occupancy and attendances often ease over the Christmas and New Year holiday period, January brings a sharp rebound as large cohorts of patients arrive within a short period. This sudden increase disrupts patient flow and adds operational pressure that can persist through the remaining winter months.</p>
+<p>This project uses time-series forecasting to anticipate key measures such as bed occupancy, attendances, admissions, and discharges across the holiday period and into January.</p>
+<p>By providing operational stakeholders with an early, evidence-based view of expected demand and patient flow, the forecasts are intended to support proactive capacity planning, resource allocation, and escalation decisions, helping services to prepare for the post-holiday surge and manage winter pressures more effectively.</p>
+<hr>
+<section id="datacise-open-learning-courses" class="level1 section-heading">
+<h1>Datacise Open Learning Courses</h1>
+</section>
+<p><a href="https://dataciseopenlearning.org/" target="_blank">Datacise Open Learning</a> provide training for data science in research. There are a variety of courses coming up! For more information, including how to register, follow the course link.</p>
+<section id="themed-dataset-workgroup-wales-environmental-datasets" class="level3">
+<h3 class="anchored" data-anchor-id="themed-dataset-workgroup-wales-environmental-datasets"><a href="https://dataciseopenlearning.org/courses/wales-environmental-datasets/" target="_blank">Themed Dataset Workgroup: Wales Environmental Datasets</a></h3>
+<p><strong>3rd December 2026, 10:00 - 11:30, Live Online</strong></p>
+<p>This course will introduce research in the SAIL databank on the wider determinants of health using linked longitudinal environmental data. We will cover how to measure environmental exposures using greenspace as an example, how this is linked using the residential anonymised linking field (RALF), and the scoping process for applying to use the data.</p>
+</section>
+<section id="adr-uk-determining-healthy-households" class="level3">
+<h3 class="anchored" data-anchor-id="adr-uk-determining-healthy-households"><a href="https://dataciseopenlearning.org/courses/adr-uk-determining-healthy-households/" target="_blank">ADR UK Determining Healthy Households</a></h3>
+<p><strong>Self-paced, Online</strong></p>
+<p>A self-paced course on how to create Household Units of Analysis (HUAs) from line-level pseudonymised GP patient data.</p>
+</section>
+<section id="trusted-research-environment-tre-courses" class="level3">
+<h3 class="anchored" data-anchor-id="trusted-research-environment-tre-courses"><a href="https://dataciseopenlearning.org/sail-databank/" target="_blank">Trusted Research Environment (TRE) Courses</a></h3>
+<p><strong>Self-paced, Online</strong></p>
+<p>Explore our suite of Trusted Research Environment / Secure Data Environment (TRE/SDE) training specifically focussed on accessing and user inductions for SAIL Databank and Dementias Platform UK Data Portal and associated hubs. All courses are free, online and self-paced.</p>
+</section>
+<section id="protecting-patient-privacy-in-ai-for-responsible-sharing-deployment" class="level3">
+<h3 class="anchored" data-anchor-id="protecting-patient-privacy-in-ai-for-responsible-sharing-deployment"><a href="https://dataciseopenlearning.org/courses/protecting-patient-privacy-in-ai-for-responsible-sharing-deployment/" target="_blank">Protecting Patient Privacy in AI for Responsible Sharing &amp; Deployment</a></h3>
+<p><strong>Self-paced, Online</strong></p>
+<p>This course introduces the privacy risks and vulnerabilities which exist in training AI models on sensitive healthcare datasets, and releasing them from trusted research environments. You will learn about these different privacy-preserving techniques and how they can be implemented given the type of data and models being used, as well as how it is being deployed or shared. You will also learn how to effectively evaluate your models to ensure they are private and safe.</p>
+<hr>
+</section>
+<section id="hdr-uk-learning-courses" class="level1 section-heading">
+<h1>HDR UK Learning Courses</h1>
+</section>
+<p>Powered by HDR UK, there are a variety of courses <a href="https://hdruklearn.org/courses" target="_blank">found here</a> covering a variety of digital, data and health related topics. It’s free to register and they are self-paced courses.</p>
+<p>Short videos, expert-led courses and live events - free to start, flexible to fit. Build the skills that healthcare and research need from you next.</p>
+<hr>
+<section id="events" class="level1 section-heading">
+<h1>Events</h1>
+</section>
+<p>Lots of exciting things coming up! See the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">full calendar here</a>, and a small selection below.</p>
+<section id="optimisation-and-supervised-learning-for-decision-making-competitors-or-partners" class="level3">
+<h3 class="anchored" data-anchor-id="optimisation-and-supervised-learning-for-decision-making-competitors-or-partners"><a href="https://www.datascienceconnects.com/DataScience/Events/Event_display.aspx?EventKey=JORSDEC26&amp;WebsiteKey=895c5ac3-48c4-4044-9150-a42812a702d2" target="_blank">Optimisation and supervised learning for decision making: competitors or partners?</a></h3>
+<p><strong>Thursday 3rd December, 13:00 - 14:00, Online</strong></p>
+<p>Machine learning (ML) is a constantly growing research area. While optimisation researchers are trying to understand how to take advantage of ML methods, ML researchers are developing algorithms to solve classical optimisation problems.</p>
+<p>Given the huge impact of ML in a large variety of disciplines and application domains, an underlying discussion topic concerns the possibility that ML may become capable of replacing optimisation. As ML is a very broad research area, we focus on supervised learning, one of the most prominent approaches.</p>
+<p>In this paper we discuss the different roles of optimisation and supervised learning in decision making processes, provide a high level overview of the ways in which each can enrich and benefit the other, and highlight research directions for an impactful interaction of the two paradigms.</p>
+</section>
+<section id="ai-and-democracy" class="level3">
+<h3 class="anchored" data-anchor-id="ai-and-democracy"><a href="https://www.lse.ac.uk/events/ai-democracy" target="_blank">AI and democracy</a></h3>
+<p><strong>Tuesday 19th January, 18:30 - 20:00, Online and In-Person (LSE Campus)</strong></p>
+<p>We cannot deny that AI is changing how our world operates. So what does this mean for democracy?</p>
+<p>In her inaugural lecture Helen Margetts examines how AI is changing the flow of information, collective action, citizen engagement, and why its democratic impact cannot be understood in isolation from other digital platforms.</p>
+<p>She will consider the challenges and opportunities this new technological era presents for democratic governance. Following the talk from Helen Margetts, attendees will have the opportunity to ask questions. The event will conclude with a drinks reception.</p>
+<p>Registration with open on Monday 14th December.</p>
+<hr>
+<p>See more future events on the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">calendar</a></p>
+<p>Know of any events we should feature next month? Let us know by clicking the “Contribute” button, or <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" target="_blank">here</a>.</p>
+<hr>
+<p>Check out our collection of training resources in the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">Resources Section</a>! Can you spot something missing? <a href="mailto:datascience@nhs.net">Contact us</a>!</p>
+</section>
+<section id="need-a-quick-break" class="level1 section-heading">
+<h1>Need a Quick Break?</h1>
+</section>
+<p><a href="https://mywordle.strivemath.com/?word=iokfs" target="_blank">How many tries will it take you?</a></p>
+<div style="text-align: center;">
+<p><a href="https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&amp;route=shorturl" class="btn-action-primary btn-action btn btn-success btn-lg">Subscribe to the community</a><a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">Contribute</a><a href="./newsletter.pdf" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">PDF Version</a></p>
+</div>
+
+
+
+ ]]></description>
+  <category>newsletter</category>
+  <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2026_11/newsletter.html</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Data Science Community for Health and Care Newsletter October 2026</title>
   <dc:creator>Elizabeth Kelly, Sofia Alabi</dc:creator>
@@ -2359,155 +2477,6 @@ Read more…
   <category>interview with a data scientist</category>
   <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_04/newsletter.html</guid>
   <pubDate>Tue, 29 Apr 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Data Science Community for Health and Care Newsletter March 2025</title>
-  <dc:creator>Jennifer Struthers, Joe Wilson, Michelle Nwachukwu</dc:creator>
-  <link>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_03/newsletter.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><img src="https://nhsengland.github.io/datascience-pd-newsletter/images/banner_march.png" class="img-fluid"></p>
-<p>Welcome to the latest newsletter from the Data Science Community for Health and Care, brought to you by the NHS England Data Science Professional Development Functional Team.</p>
-<p>The newsletter team are always happy to receive constructive feedback, and we invite you to send us any contributions you may have.</p>
-<p>If you cannot access something of interest to you, please <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new" target="_blank">reach out</a>.</p>
-<p>Thanks for reading! – newsletter team</p>
-<section id="the-aerospace-engineer-who-loved-spreadsheets" class="level1 section-heading">
-<h1>The Aerospace Engineer who Loved Spreadsheets</h1>
-</section>
-<p>Welcome to the first installment of our <strong>“Interview with a Data Scientist”</strong> series, where we explore the careers and work of the talented members of the NHS England Data Science team. We aim to showcase the fantastic individuals who contribute to the NHS England Data Science Profession and provide valuable insights for those considering a career in Data Science within the healthcare sector.</p>
-<p>The first interview is with Joe Wilson, a former Engineer whose desire to make the perfect F1 Fantasy Team during the COVID pandemic drove him to become a Data Scientist who won’t stop talking about Reproducible Analytical Pipelines.</p>
-<details>
-<summary>
-Read more…
-</summary>
-<section id="how-did-you-end-up-in-data-science-at-the-nhs-what-did-you-do-before-and-what-really-sparked-your-interest-in-this-field" class="level2">
-<h2 class="anchored" data-anchor-id="how-did-you-end-up-in-data-science-at-the-nhs-what-did-you-do-before-and-what-really-sparked-your-interest-in-this-field">How did you end up in data science at the NHS? What did you do before, and what really sparked your interest in this field?</h2>
-<p>My journey to data science at the NHS is a blend of engineering roots, a pandemic pivot, and a strong personal connection to healthcare.</p>
-<p>My academic background began with an Integrated Master’s in Aerospace Engineering. I was captivated by the problem-solving inherent in understanding how complex systems, particularly aircraft, function. This fascination with engineering persists, as evidenced by my continued interest in aerospace content.</p>
-<p>A pivotal moment that hinted at my future direction occurred during a second-year Business Simulation module. We were tasked with managing car companies within a simulated European market. I developed a comprehensive spreadsheet to optimise production, enabling us to create cost-effective cars with popular features. I would go on to make many more spreadsheets, including one that calculated my mark margins for upcoming exams to allow me to still graduate with first class honours.</p>
-<p>Following graduation, I joined a small engineering firm, where I contributed to the development of control software for automated test rigs. We built custom rigs to test components like aircraft actuators and truck brake assemblies, using the visual programming language LabVIEW. This involved wiring code sections together, and I still recognise LabVIEW’s distinctive interface in various applications, including airport airbridge controls.</p>
-<p>Unfortunately, I lost my job around the onset of the COVID-19 pandemic, coinciding with a severe contraction of the job market. During the lockdown, I used the time to learn Python, which sparked a realisation that I wanted to pursue a career in data science. While I’d always enjoyed numbers, spreadsheets, problem-solving, and programming, the pandemic provided the catalyst to connect these interests.</p>
-<p>I enrolled in a Data Science conversion Master’s program at Loughborough University, joining the inaugural cohort of the degree. The decision to apply to the NHS was deeply personal. My father was a GP and healthcare consultant, and my then-girlfriend (now wife), was training to be a doctor. The NHS’s mission resonated with me, and I discovered the NHS Digital Graduate Scheme. I applied and was fortunate enough to be accepted.</p>
-<p>I began my role at the NHS just two weeks after submitting my Master’s project.</p>
-</section>
-<section id="once-you-joined-the-nhs-what-was-that-experience-like-what-different-roles-and-teams-have-you-been-a-part-of-and-how-have-they-shaped-your-career" class="level2">
-<h2 class="anchored" data-anchor-id="once-you-joined-the-nhs-what-was-that-experience-like-what-different-roles-and-teams-have-you-been-a-part-of-and-how-have-they-shaped-your-career">Once you joined the NHS, what was that experience like? What different roles and teams have you been a part of, and how have they shaped your career?</h2>
-<p>Joining the NHS was a real whirlwind, but in the best way possible! I’ve been here for three years now, starting at NHS Digital and then transitioning into NHS England after the merger. My first two years were spent on the NHS Digital Graduate Scheme, and since then, I’ve been working as a full-fledged Data Scientist.</p>
-<p>That Graduate Scheme was incredible. We were the first cohort of its kind, a group of just under twenty, and we kicked things off with an intense eight-week coding bootcamp. It was a fantastic bonding experience – we’d be hammering away at code and then decompressing with board games during breaks.</p>
-<p>My first placement on the NHS Spine project, which is this massive, intricate system connecting all sorts of different NHS systems. Because it’s so complex, everyone was constantly learning, and that made it a really supportive environment for a newbie like me. Plus, I got to see firsthand what a well-oiled DevOps team looked like, which really shaped my approach moving forward, especially when I landed in the Business Intelligence Development Team.</p>
-<p>That team was all about building Tableau dashboards and trying to standardise things. My manager asked me to dig into the Tableau API. They had this super slow, manual process for checking dashboards, and I realised we could automate it with Python. So, I built a proof-of-concept testing framework, which was a great chance to put my NHS Spine lessons to work in a totally different area.</p>
-<p>My final placement was with the Reproducible Analytical Pipelines (RAP) Squad. We were all about promoting good coding practices for analytics and helping teams automate their workflows. Basically, we were bringing in the best of data and software engineering into the data science and analytics space. In that role, I got to write articles, create training guides, and even run workshops. We also did these ‘Engagements’ with other analytical teams, helping them improve their processes. After a year, I passed my end-of-scheme interview and got promoted to a Band 7 Data Scientist, staying with the RAP Squad and leading those Engagements.</p>
-<p>More recently, I moved to the National Secure Data Environment Service Team, or the SDE Data Wranglers. We make sure researchers get the right, pseudonymised data. While there, I also got to work on a side project developing an ML-powered tool to detect potentially sensitive information in huge datasets. It was a fun challenge, working with Docker containers, PySpark, and figuring out how to deploy ML models in a clustered computing environment.</p>
-<p>Overall, it’s been a really varied and rewarding experience. Each role has built on the last, and I’ve learned so much about the NHS and the power of data.</p>
-</section>
-<section id="what-are-you-currently-working-on-are-there-any-projects-that-youre-particularly-excited-about-or-that-you-feel-are-making-a-real-difference-what-impact-are-you-having" class="level2">
-<h2 class="anchored" data-anchor-id="what-are-you-currently-working-on-are-there-any-projects-that-youre-particularly-excited-about-or-that-you-feel-are-making-a-real-difference-what-impact-are-you-having">What are you currently working on? Are there any projects that you’re particularly excited about, or that you feel are making a real difference? What impact are you having?</h2>
-<p>Right now, I’m embedded within an analytical team focused on commissioning specialised NHS services. It’s a really interesting area, and I’m helping them boost their Reproducible Analytical Pipelines (RAP) compliance, automate some of their manual processes, and bring in some Python expertise to diversify their toolkit.</p>
-<p>One project I’m particularly excited about is automating their monthly reporting. We’ve managed to cut the processing time from a week down to just a few minutes, which is a huge win! It’s incredibly rewarding to free up my colleagues’ time, allowing them to focus on more impactful, data-driven insights rather than repetitive tasks.</p>
-<p>I’m also personally driven to achieve something new for me; building a pipeline that meets <a href="https://nhsdigital.github.io/rap-community-of-practice/introduction_to_RAP/levels_of_RAP/">Gold RAP compliance</a> standard; essentially, a fully automated and packaged analytical process. We’re facing some interesting challenges, but I’m confident that overcoming them will pave the way for more efficient and robust projects in the future.</p>
-</section>
-<section id="if-you-could-give-someone-just-starting-out-in-data-science-a-few-pieces-of-advice-what-would-they-be-and-what-resources-have-you-found-particularly-helpful-along-the-way-that-you-can-share" class="level2">
-<h2 class="anchored" data-anchor-id="if-you-could-give-someone-just-starting-out-in-data-science-a-few-pieces-of-advice-what-would-they-be-and-what-resources-have-you-found-particularly-helpful-along-the-way-that-you-can-share">If you could give someone just starting out in data science a few pieces of advice, what would they be? And what resources have you found particularly helpful along the way that you can share?</h2>
-<p>If I could give some advice to someone starting out in data science, I’d say:</p>
-<ul>
-<li><strong>Consider a conversion master’s if it’s feasible.</strong> Mine was a game-changer. It accelerated my learning so much, and it gave me a strong portfolio to show potential employers right away.
-<ul>
-<li><strong>Dive into online resources, but don’t get lost in them.</strong> There’s a wealth of information out there! <a href="https://www.kaggle.com/learn/python">Kaggle Learn</a> is a fantastic starting point.</li>
-<li><strong>Master Git and GitHub.</strong> Seriously, this is crucial. I even helped create a <a href="https://www.youtube.com/watch?v=wOk7wDsHD8o">workshop</a> for the NHS-R Community and some <a href="https://nhsdigital.github.io/rap-community-of-practice/training_resources/git/introduction-to-git/">training materials</a> on it, which you can find on the <a href="https://nhsdigital.github.io/rap-community-of-practice/">RAP Community of Practice</a> website. Learning Git and GitHub will also allow you to use GitHub codespaces, and avoid the pain of setting up your local environment.</li>
-<li><strong>Don’t just stick to tutorials.</strong> It’s easy to get stuck in tutorial hell. Find a simple, personal project that excites you. Mine was building a tool to optimise my Fantasy F1 team. Passion projects are a great way to build a portfolio and showcase your skills.</li>
-</ul>
-Basically, combine structured learning with practical application, and don’t be afraid to explore your own interests!</li>
-</ul>
-</section></details>
-
-<section id="events" class="level1 section-heading">
-<h1>Events</h1>
-</section>
-<p>Lots of exciting things coming up! See the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">full calendar here</a>, and a small selection below.</p>
-<section id="getting-started-with-open-llms" class="level3">
-<h3 class="anchored" data-anchor-id="getting-started-with-open-llms"><a href="https://www.turing.ac.uk/events/getting-started-open-llms" target="_blank">Getting started with open LLMs</a></h3>
-<p><strong>Wednesday 9th April, 10:00 - 12:00. The Alan Turing Institute (London)</strong></p>
-<p>This interactive session will introduce participants to open large language models (LLMs) and demonstrate how to apply them effectively in research and real-world scenarios.</p>
-<p>We’ll explore essential tools and workflows using platforms like Hugging Face and Ollama, covering model setup, execution, and fine-tuning for various applications.</p>
-<p>By the end of the workshop, you’ll gain hands-on experience and a solid foundation to integrate open LLMs into your own projects.</p>
-<p>Please email RDrysdale@turing.ac.uk to reserve your spot.</p>
-</section>
-<section id="how-ai-is-shaping-journalism-and-journalism-is-shaping-ai" class="level3">
-<h3 class="anchored" data-anchor-id="how-ai-is-shaping-journalism-and-journalism-is-shaping-ai"><a href="https://www.turing.ac.uk/events/how-ai-shaping-journalism-and-journalism-shaping-ai" target="_blank">How AI is shaping journalism and journalism is shaping AI</a></h3>
-<p><strong>Friday 11th April, 17:00-19:15, The Royal Institution of Great Britain, 21 Albemarle Street, London W1S 4BS</strong></p>
-<p>AI’s role in journalism goes beyond efficiency—it shapes content creation, mediates disputes, and helps mitigate bias. At the same time, it raises critical concerns about factual accuracy, bias amplification, and the distinction between AI-generated and user-generated content. This session will explore the far-reaching implications of AI-driven content creation, examining how these decisions influence public trust in journalism.</p>
-</section>
-<section id="supremacy---data-ethics-and-society-reading-group" class="level3">
-<h3 class="anchored" data-anchor-id="supremacy---data-ethics-and-society-reading-group"><a href="https://www.tickettailor.com/events/dataethics/1549481/r/nhsteams" target="_blank">Supremacy - Data Ethics and Society Reading Group</a></h3>
-<p><strong>Tuesday 29th April, 12:00-14:00, Online</strong></p>
-<p>Join us at the Data Ethics &amp; Society Reading Group to discuss Supremacy by Parmy Olson.</p>
-<p>We will be holding two sessions over two weeks. The sessions will each focus on a different section of the book- but if you can’t make the one you want to come to, we can still guarantee a great conversation! <a href="https://dataingovernment.blog.gov.uk/2025/02/17/data-ethics-and-society-join-the-conversation-in-2025/" target="_blank">Read more about our changes in our recent Data in Government blog post.</a></p>
-<p>The event is FREE to attend, but places are limited so please sign up to reserve your spot! (Registration closes on Friday 18th April at 17:00)</p>
-<p><em>Please note this event is for Public Sector workers only</em></p>
-</section>
-<section id="lse-the-power-of-data-ethics-politics-and-public-interest" class="level3">
-<h3 class="anchored" data-anchor-id="lse-the-power-of-data-ethics-politics-and-public-interest"><a href="https://www.lse.ac.uk/Events/2025/05/202505081830/data-ethics-politics-and-public-interest?_gl=1*rwgszb*_gcl_au*MTc0NDU0NDcyNC4xNzM4NTkyNjk3*_ga*MjE2MDg0MDMzLjE3Mzg1OTI2OTI.*_ga_LWTEVFESYX*MTc0MDk5NDcxNS42OS4xLjE3NDA5OTgzNzQuMjkuMC4w" target="_blank">LSE: The power of data: ethics, politics, and public interest</a></h3>
-<p><strong>Thursday 8th May, 18.30-20.00, In-person and online public event (Auditorium, Centre Building)</strong></p>
-<p>Data profoundly influences all of our lives and the social, economic and political systems that govern them. Everywhere we turn we are creating increasing amounts of data that powers decision-making algorithms and shapes our future. It is however important to remember how partial and biased data can be given the priviledged position it has in the perception of absolute truth.</p>
-<p>This event will discuss important questions around the role of data science in understanding and shaping the public interest, from access to information to civic participation and business development to democratic processes.</p>
-</section>
-<section id="ds-game-on-2025" class="level3">
-<h3 class="anchored" data-anchor-id="ds-game-on-2025"><a href="https://datasciencefestival.com/event/dsf-game-on-2025/" target="_blank">DS: Game On 2025</a></h3>
-<p><strong>Saturday 17th May, All Day, London</strong></p>
-<p>Join us for our 11th festival, DSF Game On 2025! Top tech speakers, incredible partners and a thriving community, all completely free.</p>
-<p>The ballot is open for those wanting a chance to get tickets to DSF’s Game On 2025. Click through the link above to find out how to apply, and the (free) tickets to those successful will be sent out in April.</p>
-<p>There will be a mixture of talks featured at the festival, covering all things data (science, engineering, etc) and at a variety of technical levels. You can view last years playlist on <a href="https://www.youtube.com/playlist?list=PLwzX3WM0AfxopbhVhGCA373Xk-7wNhLfq" target="_blank">YouTube here</a> to get an idea of the talks at the events.</p>
-</section>
-<section id="big-data-ldn" class="level3">
-<h3 class="anchored" data-anchor-id="big-data-ldn"><a href="https://www.bigdataldn.com/en-gb.html" target="_blank">Big Data LDN</a></h3>
-<p><strong>Wednesday 24th - Thursday 25th September, All Day, London</strong></p>
-<p>Big Data LDN is the UK’s leading free to attend data, analytics and AI conference &amp; exhibition.</p>
-<p>The two day event is a hub for the Data Community to learn and share best practice, build relationships and find the tools needed to develop an effective data-driven business.</p>
-<hr>
-<p>See more future events on the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">calendar</a></p>
-<p>Know of any events we should feature next month? Let us know by clicking the “Contribute” button, or <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" target="_blank">here</a>.</p>
-<hr>
-</section>
-<section id="confident-presenting" class="level1 section-heading">
-<h1>Confident Presenting</h1>
-</section>
-<p>The NHS England Data Science Marketing team have been busy at work creating new materials on their website, and as expert markets they want to share them here too!</p>
-<div style="text-align: center;">
-<p><img src="https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_03/confident_presenting.png" alt="A confident presenter, cartoon"></p>
-</div>
-<p>Do you want to present as speakers like Steve Jobs, Ken Robinson, or Simon Sinek, who are known for their exceptional ability to captivate and engage their audience? Keep reading to discover the techniques they use to deliver impactful and memorable presentations, building on the techniques from our away day workshop. Also make sure to check out some of <a href="https://github.com/user-attachments/files/19533717/C.M_.Presentation.Guide-v28-20250331_111607.pdf">our other resources</a> for presenting!</p>
-<section id="confident-presenting-4-simple-presentation-secrets" class="level3">
-<h3 class="anchored" data-anchor-id="confident-presenting-4-simple-presentation-secrets">💡 <strong>Confident Presenting: 4 Simple Presentation Secrets</strong></h3>
-<p>Great presentations are built on how well you engage your audience. Here’s how you can elevate your presentation game:</p>
-<p><em>Read more on our blog <a href="https://nhsengland.github.io/datascience/articles/2025/03/31/presentation-in-NHSE/">here</a></em></p>
-<p>📢 NHS England Data Science Team Comms and Marketing</p>
-<hr>
-</section>
-<section id="population-and-person-insights-analystx-ds-huddle" class="level1 section-heading">
-<h1>Population and Person Insights: AnalystX DS Huddle</h1>
-</section>
-<p>Recently, the Data Science Community for Health and Care organised a talk with the Popuation and Person Insights (PaPI) team at NHS England. The PaPI project aims to review, improve, and update the risk stratification models used in PaPI dashboards. These dashboards provide critical insights into health and care services by analysing person-level linked data, including the National Bridges to Health Segmentation Dataset.</p>
-<p><a href="https://future.nhs.uk/DataAnalytics/view?objectID=56936784" target="_blank">Check out the recording (and other previous talks) here!</a></p>
-<p>And if you would like to be invited to future events of ours, <a href="https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&amp;route=shorturl" target="_blank">sign up to our mailing list!</a></p>
-<hr>
-<section id="need-a-quick-break" class="level1 section-heading">
-<h1>Need a Quick Break?</h1>
-</section>
-<p><a href="https://mywordle.strivemath.com/?word=afirc" target="_blank">How many tries will it take you?</a></p>
-<div style="text-align: center;">
-<p><a href="https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&amp;route=shorturl" class="btn-action-primary btn-action btn btn-success btn-lg">Subscribe to the community</a><a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">Contribute</a><a href="./newsletter.pdf" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">PDF Version</a></p>
-</div>
-
-
-
- ]]></description>
-  <category>newsletter</category>
-  <category>interview with a data scientist</category>
-  <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_03/newsletter.html</guid>
-  <pubDate>Mon, 31 Mar 2025 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

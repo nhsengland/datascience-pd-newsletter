@@ -1,7 +1,8 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/archive.html",
     "items": [
+      "/posts/2026_11/newsletter.html",
       "/posts/2026_10/newsletter.html",
       "/posts/2026_09/newsletter.html",
       "/posts/2026_08/newsletter.html",
@@ -39,8 +40,9 @@
     ]
   },
   {
-    "listing": "/archive.html",
+    "listing": "/index.html",
     "items": [
+      "/posts/2026_11/newsletter.html",
       "/posts/2026_10/newsletter.html",
       "/posts/2026_09/newsletter.html",
       "/posts/2026_08/newsletter.html",
