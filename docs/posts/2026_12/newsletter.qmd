@@ -37,7 +37,7 @@ Today we're interviewing Lee Gridley, a talented Delivery Manager in the Data Sc
 <details>
   <summary>Read more...</summary>
 
-## How did you end up in Data Science at the NHS?
+### How did you end up in Data Science at the NHS?
 
 My journey into Data Science has been anything but conventional. After leaving school, I worked as a postman and a bank clerk with Halifax before deciding, at 21, to change direction. This resulted in me undertaking an Access course which led me to Sussex University, where I studied Media Studies.
 
@@ -47,7 +47,7 @@ I subsequently found myself working in various administrative roles at Southwark
 
 Fast-forward to 2023 and I found myself in the Data Science and Applied AI team. Not exactly the career path I'd imagined but I've always enjoyed working with people, technology and finding better ways of doing things. I'm certainly no Data Scientist, but I get to work alongside some very bright people, helping turn their ideas into something useful.
 
-## What has your NHS career been like, and how has it shaped you?
+### What has your NHS career been like, and how has it shaped you?
 
 I joined NHS England in 2014, initially working in South London Primary Care Commissioning before moving into the New Care Models programme, led by Samantha Jones, now Permanent Secretary at the Department of Health and Social Care.
 
@@ -57,7 +57,7 @@ A secondment into the National Patient Safety team followed in 2021, before I jo
 
 Quite a varied journey, but there's been a common thread throughout - bringing people together, making technology useful and finding practical ways to get things done. I've also learnt that being adaptable, asking questions and occasionally challenging the way things have always been done can take you a surprisingly long way.
 
-## What are you currently working on, and what excites you most?
+### What are you currently working on, and what excites you most?
 
 As a Delivery Manager, my job is essentially to help clever people do clever things without unnecessary obstacles getting in their way. That means managing projects, facilitating workshops, introducing Agile ways of working and generally helping turn good ideas into something useful.
 
@@ -69,7 +69,7 @@ I'm also interested in improving how we deliver Data Science projects. I'm a fan
 
 Ultimately, if I can make life easier for the team, encourage collaboration and help get things over the line, I'm doing my job.
 
-## What advice would you give someone starting out in Data Science?
+### What advice would you give someone starting out in Data Science?
 
 Don't be afraid to be a small fish in a big pond!
 
@@ -81,14 +81,15 @@ My advice? Stay curious, don't pretend to know everything and never underestimat
 
 And remember, Data Science isn't just about coding, algorithms and statistics. It needs people who can communicate, organise, collaborate and get things done. There's room for all sorts of backgrounds and experiences.
 
-## What resources have helped you along the way?
+### What resources have helped you along the way?
 
 Where do I start? Far too many books, websites, resources and people to mention.
 
 However, for anyone interested in delivery management, there are some excellent NHS resources worth exploring:
-* [Delivery Management Centre of Expertise](https://tinyurl.com/4cxvnnbv): A great starting point for connecting with the delivery management profession.
-* [What is Delivery Management?](https://tinyurl.com/4y6y9x5r): A useful introduction to what delivery managers actually do.
-* [Delivery Management Directory of Resources](https://tinyurl.com/yc2jp439): Plenty of guidance, tools and learning materials to explore.
+
+* [Delivery Management Centre of Expertise](https://tinyurl.com/4cxvnnbv){target="_blank"}: A great starting point for connecting with the delivery management profession.
+* [What is Delivery Management?](https://tinyurl.com/4y6y9x5r){target="_blank"}: A useful introduction to what delivery managers actually do.
+* [Delivery Management Directory of Resources](https://tinyurl.com/yc2jp439){target="_blank"}: Plenty of guidance, tools and learning materials to explore.
 
 I'm also becoming something of an AI enthusiast, particularly when it comes to Copilot and finding new ways to make everyday work more interesting, creative and efficient.
 
