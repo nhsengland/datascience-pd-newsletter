@@ -13,7 +13,7 @@ format:
       - right=20mm
 categories: ['newsletter', 'interview with a data scientist']
 description: 'The Data Science Community for Health and Care newsletter for December 2026'
-author: 'Elizabeth Kelly'
+author: 'Elizabeth Kelly, Lee Gridley'
 ---
 
 ![](../../images/banner_dec.png)
@@ -105,6 +105,58 @@ We hope you found our interview with Lee insightful! If you are interested in le
 
 ___
 
+<div class="section-heading">
+# December Analyst X Data Science Huddle
+</div>
+Recently, we had our December Analyst X Data Science Huddle!
+
+We heard from two projects:
+
+* From Activity Counts to GP Access Profiles: What 6,067 Practices Reveal
+* Time-Series Forecasting to Support Capacity Planning over the Holiday 
+
+
+As always, thank you to our presenters for sharing their interesting work!
+
+Missed the session? [Check out the recording and PowerPoint slides here](https://future.nhs.uk/DataAnalytics/view?objectID=56936784){target="_blank"}, where you will also find the recordings of previous huddles.
+
+___
+
+<div class="section-heading">
+# January Analyst X Data Science Huddle
+</div>
+**Tuesday 26th January 2027, 13:30 - 14:30, Online**
+
+The Data Science Community for Health and Care have organised the next Analyst X Data Science Huddle for January. We will hear from one project:
+
+* **SynStar: A Framework for Defining and Generating Synthetic Data Presented by Adam Hollings**
+
+We will share the abstract and more information soon!
+
+___
+
+<div class="section-heading">
+# NHS DDaT Workforce Survey
+</div>
+
+NHS England is exploring how to strengthen the professional recognition, standards and career pathways of the health and social care Digital, Data and Technology (DDaT) workforce.
+
+PUBLIC has therefore been commissioned to explore what professionalisation looks like across DDaT roles in healthcare, including the practical costs, benefits and implications for individuals and the wider system.
+
+The survey is anonymous, voluntary, and mostly multiple-choice, taking a maximum of 15 minutes. It covers:
+
+* Your role and background
+* Awareness and use of existing frameworks and support
+* Views on career progression, recognition, and professional membership
+* What you think should be prioritised first
+
+It is especially important that junior, entry-level, apprentice, and frontline DDaT staff get the chance to have their voices heard alongside senior leaders, so that future support reflects what staff at every career stage actually want and need.
+
+If you are interested, please complete the [NHS DDaT Workforce Survey](https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSe3KB8qUOTW31nkIcUsqY5Yt4pgutWgvqORS_8pe8I0tRoL0g%2Fviewform&data=05%7C02%7Celizabeth.kelly28%40nhs.net%7C318e6b96883d497490b808df5d150cb3%7C37c354b285b047f5b22207b48d774ee3%7C0%7C0%7C639332017132436185%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kPmrYsrKhpxvJx9FMhrnWAQKai4v67KnvLsGouEtx7A%3D&reserved=0){target="_blank"}!
+
+The survey is open until **Tuesday 5th January**. 
+
+___
 
 <div class="section-heading">
 # Events
@@ -117,6 +169,17 @@ Lots of exciting things coming up! See the [full calendar here](https://future.n
 **DATE, TIME, LOCATION,**
 
 A SHORT DESCRIPTION OF EVENT 
+
+### [AI and democracy](https://www.lse.ac.uk/events/ai-democracy){target="_blank"}
+**Tuesday 19th January, 18:30 - 20:00, Online and In-Person (LSE Campus)**
+
+We cannot deny that AI is changing how our world operates. So what does this mean for democracy?
+
+In her inaugural lecture Helen Margetts examines how AI is changing the flow of information, collective action, citizen engagement, and why its democratic impact cannot be understood in isolation from other digital platforms. 
+
+She will consider the challenges and opportunities this new technological era presents for democratic governance. Following the talk from Helen Margetts, attendees will have the opportunity to ask questions. The event will conclude with a drinks reception.
+
+Registration with open on Monday 14th December.
 
 ___
 
