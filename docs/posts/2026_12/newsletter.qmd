@@ -164,12 +164,6 @@ ___
 Lots of exciting things coming up! See the [full calendar here](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}, and a small selection below.
 
 
-
-### [EVENT TITLE](event link){target="_blank"}
-**DATE, TIME, LOCATION,**
-
-A SHORT DESCRIPTION OF EVENT 
-
 ### [AI and democracy](https://www.lse.ac.uk/events/ai-democracy){target="_blank"}
 **Tuesday 19th January, 18:30 - 20:00, Online and In-Person (LSE Campus)**
 
