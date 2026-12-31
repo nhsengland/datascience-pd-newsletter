@@ -10,8 +10,149 @@
 <atom:link href="https://nhsengland.github.io/datascience-pd-newsletter/index.xml" rel="self" type="application/rss+xml"/>
 <description>A newsletter to share professional development tips and opportunities for people interested in healthcare data science
 </description>
-<generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Data Science Community for Health and Care Newsletter December 2026</title>
+  <dc:creator>Elizabeth Kelly, Lee Gridley</dc:creator>
+  <link>https://nhsengland.github.io/datascience-pd-newsletter/posts/2026_12/newsletter.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><img src="https://nhsengland.github.io/datascience-pd-newsletter/images/banner_dec.png" class="img-fluid"></p>
+<p>Welcome to the latest newsletter from the Data Science Community for Health and Care, brought to you by the NHS England Data Science Professional Development Functional Team.</p>
+<p>The newsletter team are always happy to receive constructive feedback, and we invite you to send us any contributions you may have.</p>
+<p>If you cannot access something of interest to you, please <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new" target="_blank">reach out</a>.</p>
+<p>Thanks for reading! – newsletter team</p>
+<section id="interview-with-a-data-scientist---not-quite-a-data-scientist-making-the-science-deliver" class="level1 section-heading">
+<h1>Interview with a Data Scientist - Not Quite a Data Scientist: Making the Science Deliver</h1>
+</section>
+<p>Welcome to another instalment of our “Interview with a Data Scientist” series, where we aim to showcase the fantastic individuals who contribute to Data Science within the healthcare sector.</p>
+<p>Today we’re interviewing Lee Gridley, a talented Delivery Manager in the Data Science and Applied AI Team at NHS England.</p>
+<details>
+<summary>
+Read more…
+</summary>
+<section id="how-did-you-end-up-in-data-science-at-the-nhs" class="level3">
+<h3 class="anchored" data-anchor-id="how-did-you-end-up-in-data-science-at-the-nhs">How did you end up in Data Science at the NHS?</h3>
+<p>My journey into Data Science has been anything but conventional. After leaving school, I worked as a postman and a bank clerk with Halifax before deciding, at 21, to change direction. This resulted in me undertaking an Access course which led me to Sussex University, where I studied Media Studies.</p>
+<p>After graduating, I worked in the film industry, starting as a runner before becoming a cameraman at The Money Channel, owned by 60s and 70s pop idol Adam Faith. Unfortunately, the bursting of the dot.com bubble of the early noughties put an end to that.</p>
+<p>I subsequently found myself working in various administrative roles at Southwark Council, with a bit of travelling around South East Asia and Australia thrown in for good measure, before joining NHS England in 2014.</p>
+<p>Fast-forward to 2023 and I found myself in the Data Science and Applied AI team. Not exactly the career path I’d imagined but I’ve always enjoyed working with people, technology and finding better ways of doing things. I’m certainly no Data Scientist, but I get to work alongside some very bright people, helping turn their ideas into something useful.</p>
+</section>
+<section id="what-has-your-nhs-career-been-like-and-how-has-it-shaped-you" class="level3">
+<h3 class="anchored" data-anchor-id="what-has-your-nhs-career-been-like-and-how-has-it-shaped-you">What has your NHS career been like, and how has it shaped you?</h3>
+<p>I joined NHS England in 2014, initially working in South London Primary Care Commissioning before moving into the New Care Models programme, led by Samantha Jones, now Permanent Secretary at the Department of Health and Social Care.</p>
+<p>In 2016, I helped establish the FutureNHS collaboration platform which has now become the Futures collaboration platform we know and love today. I spent several years managing its development and supporting colleagues across the NHS to collaborate and share knowledge.</p>
+<p>A secondment into the National Patient Safety team followed in 2021, before I joined Data Science and Applied AI in 2023.</p>
+<p>Quite a varied journey, but there’s been a common thread throughout - bringing people together, making technology useful and finding practical ways to get things done. I’ve also learnt that being adaptable, asking questions and occasionally challenging the way things have always been done can take you a surprisingly long way.</p>
+</section>
+<section id="what-are-you-currently-working-on-and-what-excites-you-most" class="level3">
+<h3 class="anchored" data-anchor-id="what-are-you-currently-working-on-and-what-excites-you-most">What are you currently working on, and what excites you most?</h3>
+<p>As a Delivery Manager, my job is essentially to help clever people do clever things without unnecessary obstacles getting in their way. That means managing projects, facilitating workshops, introducing Agile ways of working and generally helping turn good ideas into something useful.</p>
+<p>I’ve supported projects including the migration of NHS England’s COVID-19 Early Warning System and A&amp;E Forecasting Tools, but I’m particularly enjoying my involvement with the 10 Year Workforce Plan (10YWP) project at the moment.</p>
+<p>It’s given me a fantastic opportunity to combine my delivery management experience with my growing interest in AI. I’ve been experimenting with tools like Copilot to create more engaging workshops, interactive resources and different ways of presenting information.</p>
+<p>I’m also interested in improving how we deliver Data Science projects. I’m a fan of Agile, but not a slave to it. Different projects need different approaches, and sometimes a slice of common sense beats following a methodology to the letter.</p>
+<p>Ultimately, if I can make life easier for the team, encourage collaboration and help get things over the line, I’m doing my job.</p>
+</section>
+<section id="what-advice-would-you-give-someone-starting-out-in-data-science" class="level3">
+<h3 class="anchored" data-anchor-id="what-advice-would-you-give-someone-starting-out-in-data-science">What advice would you give someone starting out in Data Science?</h3>
+<p>Don’t be afraid to be a small fish in a big pond!</p>
+<p>That’s certainly how I sometimes feel working alongside the Data Science team. Big brains tackling big problems, trying to solve some genuinely complex issues, all done whilst wearing a willing smile. What’s not to like?</p>
+<p>What I particularly appreciate is being able to ask seemingly obvious, innocuous or even slightly daft questions without anyone raising an eyebrow. For me, that’s the sign of a great working environment.</p>
+<p>My advice? Stay curious, don’t pretend to know everything and never underestimate the value of asking a simple question. Sometimes it’s the people looking at a problem from a completely different angle who spot something everyone else has missed.</p>
+<p>And remember, Data Science isn’t just about coding, algorithms and statistics. It needs people who can communicate, organise, collaborate and get things done. There’s room for all sorts of backgrounds and experiences.</p>
+</section>
+<section id="what-resources-have-helped-you-along-the-way" class="level3">
+<h3 class="anchored" data-anchor-id="what-resources-have-helped-you-along-the-way">What resources have helped you along the way?</h3>
+<p>Where do I start? Far too many books, websites, resources and people to mention.</p>
+<p>However, for anyone interested in delivery management, there are some excellent NHS resources worth exploring:</p>
+<ul>
+<li><a href="https://tinyurl.com/4cxvnnbv" target="_blank">Delivery Management Centre of Expertise</a>: A great starting point for connecting with the delivery management profession.</li>
+<li><a href="https://tinyurl.com/4y6y9x5r" target="_blank">What is Delivery Management?</a>: A useful introduction to what delivery managers actually do.</li>
+<li><a href="https://tinyurl.com/yc2jp439" target="_blank">Delivery Management Directory of Resources</a>: Plenty of guidance, tools and learning materials to explore.</li>
+</ul>
+<p>I’m also becoming something of an AI enthusiast, particularly when it comes to Copilot and finding new ways to make everyday work more interesting, creative and efficient.</p>
+<p>If there’s one thing my career has taught me, it’s that you never quite know where you’ll end up. From delivering letters and working behind a television camera to helping deliver Data Science projects for the NHS. For me, it’s certainly not been a straight line.</p>
+<p>My advice? Keep an open mind, stay curious and don’t be afraid to try something different. You never know where it might lead…</p>
+<hr>
+<p>We hope you found our interview with Lee insightful! If you are interested in learning more about those working in Data Science in healthcare, you can read our previous iterations of the <a href="https://nhsengland.github.io/datascience/articles/category/data-science-interviews/">“Interview with a Data Scientist”</a> on the NHS England Data Science Website.</p>
+</section></details>
+<hr>
+
+<section id="december-analyst-x-data-science-huddle" class="level1 section-heading">
+<h1>December Analyst X Data Science Huddle</h1>
+</section>
+<p>Recently, we had our December Analyst X Data Science Huddle!</p>
+<p>We heard from two projects:</p>
+<ul>
+<li>From Activity Counts to GP Access Profiles: What 6,067 Practices Reveal</li>
+<li>Time-Series Forecasting to Support Capacity Planning over the Holiday</li>
+</ul>
+<p>As always, thank you to our presenters for sharing their interesting work!</p>
+<p>Missed the session? <a href="https://future.nhs.uk/DataAnalytics/view?objectID=56936784" target="_blank">Check out the recording and PowerPoint slides here</a>, where you will also find the recordings of previous huddles.</p>
+<hr>
+<section id="january-analyst-x-data-science-huddle" class="level1 section-heading">
+<h1>January Analyst X Data Science Huddle</h1>
+</section>
+<p><strong>Tuesday 26th January 2027, 13:30 - 14:30, Online</strong></p>
+<p>The Data Science Community for Health and Care have organised the next Analyst X Data Science Huddle for January. We will hear from one project:</p>
+<ul>
+<li><strong>SynStar: A Framework for Defining and Generating Synthetic Data Presented by Adam Hollings</strong></li>
+</ul>
+<p>We will share the abstract and more information soon!</p>
+<hr>
+<section id="nhs-ddat-workforce-survey" class="level1 section-heading">
+<h1>NHS DDaT Workforce Survey</h1>
+</section>
+<p>NHS England is exploring how to strengthen the professional recognition, standards and career pathways of the health and social care Digital, Data and Technology (DDaT) workforce.</p>
+<p>PUBLIC has therefore been commissioned to explore what professionalisation looks like across DDaT roles in healthcare, including the practical costs, benefits and implications for individuals and the wider system.</p>
+<p>The survey is anonymous, voluntary, and mostly multiple-choice, taking a maximum of 15 minutes. It covers:</p>
+<ul>
+<li>Your role and background</li>
+<li>Awareness and use of existing frameworks and support</li>
+<li>Views on career progression, recognition, and professional membership</li>
+<li>What you think should be prioritised first</li>
+</ul>
+<p>It is especially important that junior, entry-level, apprentice, and frontline DDaT staff get the chance to have their voices heard alongside senior leaders, so that future support reflects what staff at every career stage actually want and need.</p>
+<p>If you are interested, please complete the <a href="https://gbr01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSe3KB8qUOTW31nkIcUsqY5Yt4pgutWgvqORS_8pe8I0tRoL0g%2Fviewform&amp;data=05%7C02%7Celizabeth.kelly28%40nhs.net%7C318e6b96883d497490b808df5d150cb3%7C37c354b285b047f5b22207b48d774ee3%7C0%7C0%7C639332017132436185%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=kPmrYsrKhpxvJx9FMhrnWAQKai4v67KnvLsGouEtx7A%3D&amp;reserved=0" target="_blank">NHS DDaT Workforce Survey</a>!</p>
+<p>The survey is open until <strong>Tuesday 5th January</strong>.</p>
+<hr>
+<section id="events" class="level1 section-heading">
+<h1>Events</h1>
+</section>
+<p>Lots of exciting things coming up! See the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">full calendar here</a>, and a small selection below.</p>
+<section id="ai-and-democracy" class="level3">
+<h3 class="anchored" data-anchor-id="ai-and-democracy"><a href="https://www.lse.ac.uk/events/ai-democracy" target="_blank">AI and democracy</a></h3>
+<p><strong>Tuesday 19th January, 18:30 - 20:00, Online and In-Person (LSE Campus)</strong></p>
+<p>We cannot deny that AI is changing how our world operates. So what does this mean for democracy?</p>
+<p>In her inaugural lecture Helen Margetts examines how AI is changing the flow of information, collective action, citizen engagement, and why its democratic impact cannot be understood in isolation from other digital platforms.</p>
+<p>She will consider the challenges and opportunities this new technological era presents for democratic governance. Following the talk from Helen Margetts, attendees will have the opportunity to ask questions. The event will conclude with a drinks reception.</p>
+<p>Registration with open on Monday 14th December.</p>
+<hr>
+<p>See more future events on the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">calendar</a></p>
+<p>Know of any events we should feature next month? Let us know by clicking the “Contribute” button, or <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" target="_blank">here</a>.</p>
+<hr>
+<p>Check out our collection of training resources in the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">Resources Section</a>! Can you spot something missing? <a href="mailto:datascience@nhs.net">Contact us</a>!</p>
+</section>
+<section id="need-a-quick-break" class="level1 section-heading">
+<h1>Need a Quick Break?</h1>
+</section>
+<p><a href="https://mywordle.strivemath.com/?word=yzvdy" target="_blank">How many tries will it take you?</a></p>
+<div style="text-align: center;">
+<p><a href="https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&amp;route=shorturl" class="btn-action-primary btn-action btn btn-success btn-lg">Subscribe to the community</a><a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">Contribute</a><a href="./newsletter.pdf" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">PDF Version</a></p>
+</div>
+
+
+
+ ]]></description>
+  <category>newsletter</category>
+  <category>interview with a data scientist</category>
+  <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2026_12/newsletter.html</guid>
+  <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Data Science Community for Health and Care Newsletter November 2026</title>
   <dc:creator>Elizabeth Kelly</dc:creator>
@@ -2349,134 +2490,6 @@ Read more…
   <category>interview with a data scientist</category>
   <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_05/newsletter.html</guid>
   <pubDate>Thu, 29 May 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Data Science Community for Health and Care Newsletter April 2025</title>
-  <dc:creator>Elizabeth Kelly, Sarah Culkin</dc:creator>
-  <link>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_04/newsletter.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><img src="https://nhsengland.github.io/datascience-pd-newsletter/images/banner_april.png" class="img-fluid"></p>
-<p>Welcome to the latest newsletter from the Data Science Community for Health and Care, brought to you by the NHS England Data Science Professional Development Functional Team.</p>
-<p>The newsletter team are always happy to receive constructive feedback, and we invite you to send us any contributions you may have.</p>
-<p>If you cannot access something of interest to you, please <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new" target="_blank">reach out</a>.</p>
-<p>Thanks for reading! – newsletter team</p>
-<section id="blowing-the-trumpet-for-data-science" class="level1 section-heading">
-<h1>Blowing the Trumpet for Data Science</h1>
-</section>
-<p>Welcome to the second installment of our <strong>“Interview with a Data Scientist”</strong> series, where we explore the careers and work of the talented members of the NHS England Data Science team. We aim to showcase the fantastic individuals who contribute to the NHS England Data Science Profession and provide valuable insights for those considering a career in Data Science within the healthcare sector.</p>
-<p>This week, we have the pleasure of hearing from Sarah Culkin, the Deputy Director of the Data Science team. Leveraging her experience in both health and data, Sarah is leading the charge to support the digital transformation of the NHS and champion the growth of data science as a vital profession across the organisation.</p>
-<details>
-<summary>
-Read more…
-</summary>
-<section id="how-did-you-end-up-in-data-science-at-the-nhs-what-did-you-do-before-and-what-really-sparked-your-interest-in-this-field" class="level2">
-<h2 class="anchored" data-anchor-id="how-did-you-end-up-in-data-science-at-the-nhs-what-did-you-do-before-and-what-really-sparked-your-interest-in-this-field">How did you end up in data science at the NHS? What did you do before, and what really sparked your interest in this field?</h2>
-<p>I studied chemistry at the University of Leeds; after my undergraduate degree, I stayed on to pursue a PhD in organic chemistry.</p>
-<p>My research focused on peptides and proteins, which meant a significant amount of time in the lab, and more time than I’d like to recall spent washing glassware! However, a turning point came when the department acquired a robot to run experiments. This was my first real immersion in programming and data handling.</p>
-<p>Towards the end of my PhD, I came across a job advertisement for the Government Operational Research Service (GORS), a service often considered a precursor to modern data science. I applied and was placed within the Department of Health.</p>
-<p>I’ve remained within the health sector and the realm of data ever since, for about 17 years now, although I’ve had the opportunity to work in many different areas.</p>
-<p>My passion for data science truly ignited around 2016, and I took the initiative to establish a small data science team within the Department of Health. Since then, I’ve held a variety of roles across the Department of Health and Social Care (DHSC), NHS England, and NHSX. I also spent some valuable time at Leeds Teaching Hospitals Trust and in a data policy role. Ultimately, though, leading a data science team is where my true passion lies.</p>
-</section>
-<section id="what-are-you-currently-working-on-are-there-any-projects-that-youre-particularly-excited-about-or-that-you-feel-are-making-a-real-difference-what-impact-are-you-having" class="level2">
-<h2 class="anchored" data-anchor-id="what-are-you-currently-working-on-are-there-any-projects-that-youre-particularly-excited-about-or-that-you-feel-are-making-a-real-difference-what-impact-are-you-having">What are you currently working on? Are there any projects that you’re particularly excited about, or that you feel are making a real difference? What impact are you having?</h2>
-<p>As Deputy Director of the Data Science team at NHS England, my focus has shifted from direct project involvement to leading the team and shaping its strategic direction. While I miss the day-to-day project work, I now dedicate my time to raising the team’s profile and securing new opportunities for us to contribute.</p>
-<p>Two current areas of work particularly excite me. Firstly, the ongoing development of data science as a recognised profession within the NHS.</p>
-<p>For example, our PhD intern programme, which connects the NHS with early-career researchers in academia, has been running successfully for several years (more information can be found <a href="https://nhsengland.github.io/datascience/PhDInterns/">here</a>). This initiative brings fresh perspectives and skills into the NHS.</p>
-<p>We also now oversee a Data Science Masters programme, a fantastic opportunity to provide advanced training to our colleagues, enhancing their capabilities and the overall data science capacity within the NHS.</p>
-<p>I was also involved in developing the data science <a href="https://future.nhs.uk/DataAnalytics/view?objectID=31311216">competency frameworks</a> and, more recently, a continuous professional development policy. I firmly believe that having a clear, fair, well-defined, and well-promoted profession is crucial for attracting and retaining talent and ensuring high standards.</p>
-<p>More recently, I’ve had the rewarding experience of engaging in school outreach. The sessions at primary schools were particularly memorable; the children’s questions are often wonderfully wild, funny, and insightful!</p>
-<p>The second area that truly excites me is shaping the new projects coming into the team. I’m particularly keen to see how data science can effectively support the digital transformation initiatives within the NHS, as well as inform crucial operational decisions.</p>
-<p>It’s fascinating to observe how different teams operate and identify how data science can provide valuable assistance. I play a key role in scoping these projects to ensure they not only meet but potentially exceed the initial requirements.</p>
-<p>Increasingly, we’re seeing colleagues interested in leveraging the power of AI in their work, which brings exciting new challenges, opportunities, and collaborations for our team.</p>
-</section>
-<section id="if-you-could-give-someone-just-starting-out-in-data-science-a-few-pieces-of-advice-what-would-they-be-and-what-resources-have-you-found-particularly-helpful-along-the-way-that-you-can-share" class="level2">
-<h2 class="anchored" data-anchor-id="if-you-could-give-someone-just-starting-out-in-data-science-a-few-pieces-of-advice-what-would-they-be-and-what-resources-have-you-found-particularly-helpful-along-the-way-that-you-can-share">If you could give someone just starting out in data science a few pieces of advice, what would they be? And what resources have you found particularly helpful along the way that you can share?</h2>
-<p>My advice for aspiring data scientists would be two things:</p>
-<p>Firstly, cultivate the ability to explain complex, technical, and potentially dry subjects in a simple and engaging manner. Think to yourself, ‘Can I explain what I’m doing to a 9-year-old in a way that they would not only understand but also find captivating?’ Channel your inner kids’ TV presenter or science journalist!</p>
-<p>A great way to achieve this is by using everyday analogies. Try comparing a project, process, or problem to a familiar, everyday situation. Recently, when explaining technical concepts, I’ve used examples like visiting a restaurant or using an iPhone.</p>
-<p>If you can help people, feel intelligent (rather than prioritising making yourself appear intelligent!), they are far more likely to engage with and remember what you’re trying to convey.</p>
-<p>It’s natural, after completing a complex piece of work, to want to highlight its difficulty and intricacy. While sometimes this is necessary, generally, strive to find common ground and make the concepts accessible.</p>
-<p>Secondly, ensure you have a solid grasp of the fundamentals of the data science technique or approach you’re using, including its potential weaknesses as well as its strengths compared to other methods.</p>
-<p>In an age where we can execute complicated processes and code with a few clicks, it’s not always mandatory to delve into the underlying statistical models. However, to build your own confidence and effectively explain your work to others, this understanding of the fundamentals is, for me, paramount. It also equips you to critically evaluate the next ‘new big thing’ that emerges. Aim to be a cynical optimist in your approach.</p>
-<hr>
-<p>We hope you found this interview with Sarah Culkin insightful. Her journey and advice offer valuable perspectives for those interested in contributing to the growing field of data science within the NHS. For more information about the NHS England Data Science Profession, please visit our <a href="https://nhsengland.github.io/datascience/">website</a>. Here you can also find our first ‘Interview with a Data Scientist’ with Joe Wilson, <a href="https://nhsengland.github.io/datascience/articles/2025/04/16/interview_with_joseph_wilson/">The Aerospace Engineer who Loved Spreadsheets</a>.</p>
-</section></details>
-
-<section id="events" class="level1 section-heading">
-<h1>Events</h1>
-</section>
-<p>Lots of exciting things coming up! See the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">full calendar here</a>, and a small selection below.</p>
-<section id="supremacy---data-ethics-and-society-reading-group" class="level3">
-<h3 class="anchored" data-anchor-id="supremacy---data-ethics-and-society-reading-group"><a href="https://www.tickettailor.com/events/dataethics/1549481/r/nhsteams" target="_blank">Supremacy - Data Ethics and Society Reading Group</a></h3>
-<p><strong>Tuesday 29th April, 12:00-14:00, Online</strong></p>
-<p>Join us at the Data Ethics &amp; Society Reading Group to discuss Supremacy by Parmy Olson.</p>
-<p>We will be holding two sessions over two weeks. The sessions will each focus on a different section of the book- but if you can’t make the one you want to come to, we can still guarantee a great conversation! <a href="https://dataingovernment.blog.gov.uk/2025/02/17/data-ethics-and-society-join-the-conversation-in-2025/" target="_blank">Read more about our changes in our recent Data in Government blog post.</a></p>
-<p>The event is FREE to attend, but places are limited so please sign up to reserve your spot! (Registration closes on Friday 18th April at 17:00)</p>
-<p><em>Please note this event is for Public Sector workers only</em></p>
-</section>
-<section id="lse-the-power-of-data-ethics-politics-and-public-interest" class="level3">
-<h3 class="anchored" data-anchor-id="lse-the-power-of-data-ethics-politics-and-public-interest"><a href="https://www.lse.ac.uk/Events/2025/05/202505081830/data-ethics-politics-and-public-interest?_gl=1*rwgszb*_gcl_au*MTc0NDU0NDcyNC4xNzM4NTkyNjk3*_ga*MjE2MDg0MDMzLjE3Mzg1OTI2OTI.*_ga_LWTEVFESYX*MTc0MDk5NDcxNS42OS4xLjE3NDA5OTgzNzQuMjkuMC4w" target="_blank">LSE: The power of data: ethics, politics, and public interest</a></h3>
-<p><strong>Thursday 8th May, 18.30-20.00, In-person and online public event (Auditorium, Centre Building)</strong></p>
-<p>Data profoundly influences all of our lives and the social, economic and political systems that govern them. Everywhere we turn we are creating increasing amounts of data that powers decision-making algorithms and shapes our future. It is however important to remember how partial and biased data can be given the priviledged position it has in the perception of absolute truth.</p>
-<p>This event will discuss important questions around the role of data science in understanding and shaping the public interest, from access to information to civic participation and business development to democratic processes.</p>
-</section>
-<section id="ds-game-on-2025" class="level3">
-<h3 class="anchored" data-anchor-id="ds-game-on-2025"><a href="https://datasciencefestival.com/event/dsf-game-on-2025/" target="_blank">DS: Game On 2025</a></h3>
-<p><strong>Saturday 17th May, All Day, London</strong></p>
-<p>Join us for our 11th festival, DSF Game On 2025! Top tech speakers, incredible partners and a thriving community, all completely free.</p>
-<p>The ballot is open for those wanting a chance to get tickets to DSF’s Game On 2025. Click through the link above to find out how to apply, and the (free) tickets to those successful will be sent out in April.</p>
-<p>There will be a mixture of talks featured at the festival, covering all things data (science, engineering, etc) and at a variety of technical levels. You can view last years playlist on <a href="https://www.youtube.com/playlist?list=PLwzX3WM0AfxopbhVhGCA373Xk-7wNhLfq" target="_blank">YouTube here</a> to get an idea of the talks at the events.</p>
-</section>
-<section id="pint-of-science-2025" class="level3">
-<h3 class="anchored" data-anchor-id="pint-of-science-2025"><a href="https://www.turing.ac.uk/events/pint-science-2025" target="_blank">Pint of Science 2025</a></h3>
-<p><strong>Tuesday 20th May, 18:30 - 21:30. Prince Albert Pub, 163 Royal College Street, London, NW1 0SG</strong></p>
-<p>We’re told AI is taking an increasingly important role in decision-making, but what does this really mean? And how should we, the people, respond to this? Understanding how AI is <em>really</em> being used for prediction and decision-making is the best tool for interpreting the daily flow of AI news.</p>
-<p>Three researchers from the Alan Turing Institute will take to the stage to help. We’ll hear how AI is being used in the real world and how it relates to the big things in life: health, travel safety and (most important of all) the weather. Plus join in with our annual Big Quiz of AI!</p>
-</section>
-<section id="health-data-science-seminar-series" class="level3">
-<h3 class="anchored" data-anchor-id="health-data-science-seminar-series"><a href="https://www.eventbrite.co.uk/e/health-data-science-seminar-series-tickets-1329649059129?aff=ebdsoporgprofile&amp;_gl=1*90qvwn*_up*MQ..*_ga*MTkyMDUyNDM4NC4xNzQ1ODI4MjAy*_ga_TQVES5V6SH*MTc0NTgyODIwMS4xLjAuMTc0NTgyODIwMS4wLjAuMA.." target="_blank">Health Data Science Seminar Series</a></h3>
-<p><strong>Wednesday 4th June, 14:00 - 15:30, Online </strong></p>
-<p>This series of seminars presents an exciting opportunity to hear about recent developments in health data science, generate ideas and help build the health data science community. It is hosted by the ONS’s Data Science Campus and Health Analysis Team in partnership with Health Data Research UK (HDR UK).</p>
-<p>The Health Data Science Seminar series provides a dedicated space for data scientists, policymakers, health professionals, academics, epidemiologists, statisticians and other members of the data science community to come together and explore the potential of data science, to help improve health and health policy. Sign up now and be part of the conversation - it’s free!</p>
-<p>Please note, this seminar takes place on Microsoft Teams, with the access link to be sent to all registered attendees at least 24 hours before the start of the event.</p>
-<p>If you have any questions about this seminar, please email outreach.engagement.community@ons.gov.uk.</p>
-</section>
-<section id="big-data-ldn" class="level3">
-<h3 class="anchored" data-anchor-id="big-data-ldn"><a href="https://www.bigdataldn.com/en-gb.html" target="_blank">Big Data LDN</a></h3>
-<p><strong>Wednesday 24th - Thursday 25th September, All Day, London</strong></p>
-<p>Big Data LDN is the UK’s leading free to attend data, analytics and AI conference &amp; exhibition.</p>
-<p>The two day event is a hub for the Data Community to learn and share best practice, build relationships and find the tools needed to develop an effective data-driven business.</p>
-<hr>
-<p>See more future events on the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">calendar</a></p>
-<p>Know of any events we should feature next month? Let us know by clicking the “Contribute” button, or <a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" target="_blank">here</a>.</p>
-<hr>
-</section>
-<section id="using-ai-for-early-detection-of-lung-cancer" class="level1 section-heading">
-<h1>Using AI for early detection of lung cancer</h1>
-</section>
-<p>Looking for an interesting read? The British Journal of General Practice has a paper on <a href="https://bjgp.org/content/early/2025/04/21/BJGP.2023.0489">Artificial intelligence for early detection of lung cancer in GPs’ clinical notes: a retrospective observational cohort study</a>.</p>
-<p>The paper looks at developing new prediction tools to improve the risk assessment of lung cancer, by performing text analysis on electronic patient data using natural language processing and machine learning. The processing is applied to general practice files of four networks in the Netherlands.</p>
-<hr>
-<p>Check out our collection of training resources in the <a href="https://future.nhs.uk/DataAnalytics/view?objectID=861745" target="_blank">Resources Section</a>! Can you spot something missing? <a href="mailto:datascience@nhs.net">Contact us</a>!</p>
-<section id="need-a-quick-break" class="level1 section-heading">
-<h1>Need a Quick Break?</h1>
-</section>
-<p><a href="https://mywordle.strivemath.com/?word=hsruy" target="_blank">How many tries will it take you?</a></p>
-<div style="text-align: center;">
-<p><a href="https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&amp;route=shorturl" class="btn-action-primary btn-action btn btn-success btn-lg">Subscribe to the community</a><a href="https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&amp;labels=&amp;projects=&amp;template=suggest-some-newsletter-content-.md&amp;title=" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">Contribute</a><a href="./newsletter.pdf" class="btn-action-primary btn-action btn btn-info btn-lg" target="_blank">PDF Version</a></p>
-</div>
-
-
-
- ]]></description>
-  <category>newsletter</category>
-  <category>interview with a data scientist</category>
-  <guid>https://nhsengland.github.io/datascience-pd-newsletter/posts/2025_04/newsletter.html</guid>
-  <pubDate>Tue, 29 Apr 2025 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
