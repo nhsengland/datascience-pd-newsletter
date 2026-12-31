@@ -1,0 +1,157 @@
+---
+title: 'Data Science Community for Health and Care Newsletter December 2026'
+date: '2026-12-31'
+format:
+  html:
+    css: index.css
+  pdf:
+    toc: false
+    geometry: 
+      - top=10mm
+      - bottom=10mm
+      - left=20mm
+      - right=20mm
+categories: ['newsletter', 'interview with a data scientist']
+description: 'The Data Science Community for Health and Care newsletter for December 2026'
+author: 'Elizabeth Kelly'
+---
+
+![](../../images/banner_dec.png)
+
+Welcome to the latest newsletter from the Data Science Community for Health and Care, brought to you by the NHS England Data Science Professional Development Functional Team. 
+
+The newsletter team are always happy to receive constructive feedback, and we invite you to send us any contributions you may have. 
+
+If you cannot access something of interest to you, please [reach out](https://github.com/nhsengland/datascience-pd-newsletter/issues/new){target="_blank"}. 
+
+Thanks for reading! – newsletter team 
+
+<div class="section-heading">
+# Interview with a Data Scientist - Not Quite a Data Scientist: Making the Science Deliver
+</div>
+
+Welcome to another instalment of our "Interview with a Data Scientist" series, where we aim to showcase the fantastic individuals who contribute to Data Science within the healthcare sector.
+
+Today we're interviewing Lee Gridley, a talented Delivery Manager in the Data Science and Applied AI Team at NHS England. 
+
+<details>
+  <summary>Read more...</summary>
+
+## How did you end up in Data Science at the NHS?
+
+My journey into Data Science has been anything but conventional. After leaving school, I worked as a postman and a bank clerk with Halifax before deciding, at 21, to change direction. This resulted in me undertaking an Access course which led me to Sussex University, where I studied Media Studies.
+
+After graduating, I worked in the film industry, starting as a runner before becoming a cameraman at The Money Channel, owned by 60s and 70s pop idol Adam Faith. Unfortunately, the bursting of the dot.com bubble of the early noughties put an end to that.
+
+I subsequently found myself working in various administrative roles at Southwark Council, with a bit of travelling around South East Asia and Australia thrown in for good measure, before joining NHS England in 2014.
+
+Fast-forward to 2023 and I found myself in the Data Science and Applied AI team. Not exactly the career path I'd imagined but I've always enjoyed working with people, technology and finding better ways of doing things. I'm certainly no Data Scientist, but I get to work alongside some very bright people, helping turn their ideas into something useful.
+
+## What has your NHS career been like, and how has it shaped you?
+
+I joined NHS England in 2014, initially working in South London Primary Care Commissioning before moving into the New Care Models programme, led by Samantha Jones, now Permanent Secretary at the Department of Health and Social Care.
+
+In 2016, I helped establish the FutureNHS collaboration platform which has now become the Futures collaboration platform we know and love today. I spent several years managing its development and supporting colleagues across the NHS to collaborate and share knowledge.
+
+A secondment into the National Patient Safety team followed in 2021, before I joined Data Science and Applied AI in 2023.
+
+Quite a varied journey, but there's been a common thread throughout - bringing people together, making technology useful and finding practical ways to get things done. I've also learnt that being adaptable, asking questions and occasionally challenging the way things have always been done can take you a surprisingly long way.
+
+## What are you currently working on, and what excites you most?
+
+As a Delivery Manager, my job is essentially to help clever people do clever things without unnecessary obstacles getting in their way. That means managing projects, facilitating workshops, introducing Agile ways of working and generally helping turn good ideas into something useful.
+
+I've supported projects including the migration of NHS England's COVID-19 Early Warning System and A&E Forecasting Tools, but I'm particularly enjoying my involvement with the 10 Year Workforce Plan (10YWP) project at the moment.
+
+It's given me a fantastic opportunity to combine my delivery management experience with my growing interest in AI. I've been experimenting with tools like Copilot to create more engaging workshops, interactive resources and different ways of presenting information.
+
+I'm also interested in improving how we deliver Data Science projects. I'm a fan of Agile, but not a slave to it. Different projects need different approaches, and sometimes a slice of common sense beats following a methodology to the letter.
+
+Ultimately, if I can make life easier for the team, encourage collaboration and help get things over the line, I'm doing my job.
+
+## What advice would you give someone starting out in Data Science?
+
+Don't be afraid to be a small fish in a big pond!
+
+That's certainly how I sometimes feel working alongside the Data Science team. Big brains tackling big problems, trying to solve some genuinely complex issues, all done whilst wearing a willing smile. What's not to like?
+
+What I particularly appreciate is being able to ask seemingly obvious, innocuous or even slightly daft questions without anyone raising an eyebrow. For me, that's the sign of a great working environment.
+
+My advice? Stay curious, don't pretend to know everything and never underestimate the value of asking a simple question. Sometimes it's the people looking at a problem from a completely different angle who spot something everyone else has missed.
+
+And remember, Data Science isn't just about coding, algorithms and statistics. It needs people who can communicate, organise, collaborate and get things done. There's room for all sorts of backgrounds and experiences.
+
+## What resources have helped you along the way?
+
+Where do I start? Far too many books, websites, resources and people to mention.
+
+However, for anyone interested in delivery management, there are some excellent NHS resources worth exploring:
+* [Delivery Management Centre of Expertise](https://tinyurl.com/4cxvnnbv): A great starting point for connecting with the delivery management profession.
+* [What is Delivery Management?](https://tinyurl.com/4y6y9x5r): A useful introduction to what delivery managers actually do.
+* [Delivery Management Directory of Resources](https://tinyurl.com/yc2jp439): Plenty of guidance, tools and learning materials to explore.
+
+I'm also becoming something of an AI enthusiast, particularly when it comes to Copilot and finding new ways to make everyday work more interesting, creative and efficient.
+
+If there's one thing my career has taught me, it's that you never quite know where you'll end up. From delivering letters and working behind a television camera to helping deliver Data Science projects for the NHS. For me, it's certainly not been a straight line.
+
+My advice? Keep an open mind, stay curious and don't be afraid to try something different. You never know where it might lead…
+
+___
+
+We hope you found our interview with Lee insightful! If you are interested in learning more about those working in Data Science in healthcare, you can read our previous iterations of the ["Interview with a Data Scientist"](https://nhsengland.github.io/datascience/articles/category/data-science-interviews/) on the NHS England Data Science Website.
+ 
+</details>
+
+___
+
+
+<div class="section-heading">
+# Events
+</div>
+Lots of exciting things coming up! See the [full calendar here](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}, and a small selection below.
+
+
+
+### [EVENT TITLE](event link){target="_blank"}
+**DATE, TIME, LOCATION,**
+
+A SHORT DESCRIPTION OF EVENT 
+
+___
+
+See more future events on the [calendar](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}
+
+Know of any events we should feature next month? Let us know by clicking the "Contribute" button, or [here](https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&labels=&projects=&template=suggest-some-newsletter-content-.md&title=){target="_blank"}.
+
+<div class="section-heading">
+# Knowledge Sharing
+</div>
+
+TEXT
+
+___
+
+
+<div class="section-heading">
+# Training Opportunities
+</div>
+
+TEXT
+
+___
+
+Check out our collection of training resources in the [Resources Section](https://future.nhs.uk/DataAnalytics/view?objectID=861745){target="_blank"}! Can you spot something missing? [Contact us](mailto:datascience@nhs.net)!
+
+<div class="section-heading">
+# Need a Quick Break?
+</div>
+
+[How many tries will it take you?](custom_wordle_link){target="_blank"}
+
+
+
+<div style="text-align: center;">
+
+[Subscribe to the community](https://forms.office.com/pages/responsepage.aspx?id=slTDN7CF9UeyIge0jXdO48pr_29hyJFKpCZ7SYYvjeFUNUVPMUk0STlDRlJMNklIWEI3V0NZVTZXVS4u&route=shorturl){.btn-action-primary .btn-action .btn .btn-success .btn-lg role="button"}[Contribute](https://github.com/nhsengland/datascience-pd-newsletter/issues/new?assignees=&labels=&projects=&template=suggest-some-newsletter-content-.md&title=){.btn-action-primary .btn-action .btn .btn-info .btn-lg role="button" target="_blank"}[PDF Version](./newsletter.pdf){.btn-action-primary .btn-action .btn .btn-info .btn-lg role="button" target="_blank"}
+</div>
+
